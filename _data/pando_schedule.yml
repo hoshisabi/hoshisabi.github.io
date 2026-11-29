@@ -3,7 +3,7 @@
 # Do not edit by hand — your changes will be overwritten on the next refresh.
 
 source: https://warhorn.net/events/pandodnd/schedule/Ya7RynA9U_XsaE_Ve6Ht.atom
-generated_at: '2026-11-28T15:16:11+00:00'
+generated_at: '2026-11-29T15:18:07+00:00'
 entries:
 - code: DDHC-HBD
   title: Hold Back the Dead
@@ -12,3 +12,32 @@ entries:
   tier: Tier 2 · APL 8 · 2 hours
   summary: DDHC-HBD Hold Back the Dead Wed 12/2 7-9pm at Online (details in event)
   link: https://warhorn.net/events/pandodnd/schedule/sessions/f38384e0-c29e-4d6b-b34f-f4e82920635c
+- code: FR-DC-LOOSE-003
+  title: This Spells Trouble
+  date: '2026-12-09T19:00:00-05:00'
+  end: '2026-12-09T21:00:00-05:00'
+  tier: Tier 2 · APL 8 · 2 hours
+  summary: FR-DC-LOOSE-003 This Spells Trouble Wed 12/9 7-9pm at Online (details in
+    event)
+  link: https://warhorn.net/events/pandodnd/schedule/sessions/e0132a61-d2fd-4718-a345-ebdcbe2fe154
+- code: DDAL00-05
+  title: Winter's Splendor
+  date: '2026-12-16T19:00:00-05:00'
+  end: '2026-12-16T21:00:00-05:00'
+  tier: Tier 2 · APL 8 · 2 hours
+  summary: DDAL00-05 Winter's Splendor Wed 12/16 7-9pm at Online (details in event)
+  link: https://warhorn.net/events/pandodnd/schedule/sessions/dec22656-8814-4bbe-a896-ec3aa9fa3246
+- code: DDAL00-04
+  title: Winter's Flame
+  date: '2026-12-23T19:00:00-05:00'
+  end: '2026-12-23T21:00:00-05:00'
+  tier: Tier 2 · APL 8 · 2 hours
+  summary: DDAL00-04 Winter's Flame Wed 12/23 7-9pm at Online (details in event)
+  link: https://warhorn.net/events/pandodnd/schedule/sessions/8c0941b6-0c3d-4441-a8c7-6ebe4859d7bd
+- code: SJ-DC
+  title: Happy New Year!
+  date: '2026-12-30T19:00:00-05:00'
+  end: '2026-12-30T21:00:00-05:00'
+  tier: Tier 2 · APL 8 · 2 hours
+  summary: SJ-DC Happy New Year! Wed 12/30 7-9pm at Online (details in event)
+  link: https://warhorn.net/events/pandodnd/schedule/sessions/81aa188b-6127-45c9-8146-413bf1c8526b
