@@ -6,11 +6,11 @@ title: Orin Darkward
 player: Trey
 player_slug: trey
 race: Human
-class: Ranger 3 (Gloom Stalker)
+class: Ranger 4 (Gloom Stalker)
 background: Guide
 dnd_beyond: https://www.dndbeyond.com/characters/169793695
 image: /rpg/log/public/images/portraits/orin-darkward.webp
-last_seen: "2026-11-28"
+last_seen: "2026-12-05"
 ---
 
 ## Appearances
@@ -19,5 +19,6 @@ last_seen: "2026-11-28"
 - **2026-10-10** — [Session 13 (October 10, 2026)](../sessions/2026-10-10) (*Oath Bound Blade*)
 - **2026-10-24** — [Session 14 (October 24, 2026)](../sessions/2026-10-24) (*Nine Swords Against Chaos*)
 - **2026-11-28** — [Session 15 (November 28, 2026)](../sessions/2026-11-28) (*Shadows Beneath the Skull*)
+- **2026-12-05** — [Session 16 (December 5, 2026)](../sessions/2026-12-05) (*Echoes of Betrayal*)
 
 _Note: drop-in roster; this page grows when the character appears in recaps._
