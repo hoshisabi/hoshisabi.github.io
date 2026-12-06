@@ -17,7 +17,7 @@ image_prompt: >-
   gray-green skin, strong jaw with short tusks, calm and calculating expression suggesting
   quiet strategic intelligence, holding a single chess piece between two fingers and studying
   it thoughtfully, full figure standing, broad shoulders filling the frame, warm amber accent highlight
-last_seen: "2026-10-16"
+last_seen: "2026-12-04"
 ---
 
 ## Description
@@ -56,3 +56,4 @@ Efficient. Does what needs doing without announcing it. When Berg speaks Orcish 
 - **2026-10-02** — [Session 21 (October 2, 2026)](../sessions/2026-10-02) (*Tribe of the Weaver*) — gave Grath his Potion of Heroism before Grath went north alone; made himself the bird's target and parried 25 down to 14; levered free of the talon with his pike (inspiration, Tactical Mind, Athletics 19) and fell 30 feet
 - **2026-10-09** — [Session 22 (October 9, 2026)](../sessions/2026-10-09) (*One Fabric*) — given the hunters' empty seat on the elders' council; questioned Grath before the elders; Persuasion 21 for food and long-term survival; "corporate ones and franchise ones" (19, 19, 19) got Thessaly welcomed; Potion of Heroism returned unopened
 - **2026-10-16** — [Session 23 (October 16, 2026)](../sessions/2026-10-16) (*The Start of Something Bigger*) — first Interception since the first session, 10 off the crit on Alina; jumped the switchback (Athletics 24, six damage) into the mages and dropped two of them
+- **2026-12-04** — [Session 24 (December 4, 2026)](../sessions/2026-12-04) (*Send in the Cleanup Crew*) — Goading Attack into the iron bear; Indomitable rolled a 19 against its dominating glyph; crit it for 32; took 20 force from wizards who mistook him for a prisoner; Savage Attacker dropped a wizard, Bait and Switch put armor on Father Joseph

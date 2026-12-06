@@ -17,7 +17,7 @@ image_prompt: >-
   markings, alert amber eyes, lean muscular build, wearing practical dark leather traveling clothes
   and a wrapped scarf, short blades at his belt, quiet and competent expression suggesting someone
   accustomed to moving unseen through dangerous places, warm amber accent highlight
-last_seen: "2026-10-16"
+last_seen: "2026-12-04"
 ---
 
 ## Description
@@ -57,3 +57,4 @@ Lawful Neutral and quietly competent. Willing to skin a wolf to earn a nod from 
 - **2026-10-02** — [Session 21 (October 2, 2026)](../sessions/2026-10-02) (*Tribe of the Weaver*) — told Father Joseph everything about the other Rivers; named the one-day-old River Achicahua, strong water; cut the collared bird for 25
 - **2026-10-09** — [Session 22 (October 9, 2026)](../sessions/2026-10-09) (*One Fabric*) — Perception 29 caught Tarsk telling Veska about Tarn; Insight 18 on Durok; told the bird story straight on Performance 18; shed another level of exhaustion
 - **2026-10-16** — [Session 23 (October 16, 2026)](../sessions/2026-10-16) (*The Start of Something Bigger*) — Perception 30 over the Brotherhood camp, then a 26 found Tarn's cord at the perch; his pack map led to the hidden Netherese stair; passive 20 spotted Tarn; Evasion against the frost breath; sneak attack for 21 and Steady Aim for 24 killed two mages
+- **2026-12-04** — [Session 24 (December 4, 2026)](../sessions/2026-12-04) (*Send in the Cleanup Crew*) — flash-frozen, held still for Steady Aim: natural 20, 35 damage, exactly what the last wolf had; gave Hollis Marr his last healing potion; took 11 lightning trying Sleight of Hand on a door keyed to a hand

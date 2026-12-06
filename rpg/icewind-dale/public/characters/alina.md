@@ -17,7 +17,7 @@ image_prompt: >-
   brown hair in a bob cut, striking violet eyes, pointy ears, wearing a dark blue long coat over
   a deep magenta blouse, leather crossbody satchel, one hand raised holding a crackling glowing
   orb of eldritch energy, alert and confident expression with dry humor, warm amber accent highlight
-last_seen: "2026-10-16"
+last_seen: "2026-12-04"
 ---
 
 ## Description
@@ -57,3 +57,4 @@ Quick with dry humor and comfortable with risk — "that's a risk I'm willing to
 - **2026-10-02** — [Session 21 (October 2, 2026)](../sessions/2026-10-02) (*Tribe of the Weaver*) — crept up on Grath on a dirty 20 and let him go; answered Thessaly Vorn's Sending: "Yes, we will shelter. Hurry."; grabbed thirty feet up, summoned a dragon from inside a talon; dropped by the bird after a crit
 - **2026-10-09** — [Session 22 (October 9, 2026)](../sessions/2026-10-09) (*One Fabric*) — came in on broken bones; 20 on the bird story; traced the Great Hall strangeness to Joseph's pebble and proposed Durok as an Arveth detector; pressed Aldric about his scars
 - **2026-10-16** — [Session 23 (October 16, 2026)](../sessions/2026-10-16) (*The Start of Something Bigger*) — drank Durok's tea (Constitution 19) and saw the pebble's roots under the Great Hall; Arcana 18 read the perches as linked enlargement; Fireball for 22 on all three wolves; took a 36-point crit; Intelligence 18 and the doll opened the Netherese door
+- **2026-12-04** — [Session 24 (December 4, 2026)](../sessions/2026-12-04) (*Send in the Cleanup Crew*) — 4th-level Fireball melted two of three wolves, a second angled around Berg brought the bear low; Magic Missile finished two wizards; Arcana 18 tied the Shaping House crackle to the perch magic; spell slots opened the caretaker's hand-keyed door
