@@ -100,6 +100,7 @@
         </div>
 
         <a href="https://pandodnd.com">PandoDnD</a>
+        {% if site.posts.size > 0 %}<a href="{{ '/blog/' | relative_url }}"{% if page.url contains "/blog/" %} aria-current="page"{% endif %}>Blog</a>{% endif %}
         <a class="nav-icon" href="https://github.com/hoshisabi" aria-label="GitHub">
           {% include icons.html name="github" size=16 %}
         </a>
@@ -146,6 +147,7 @@
           <a class="mobile-nav-sublink is-more" href="{{ '/mycharacters' | relative_url }}">All characters →</a>
         </div>
         <a class="mobile-nav-link" href="https://pandodnd.com">PandoDnD</a>
+        {% if site.posts.size > 0 %}<a class="mobile-nav-link" href="{{ '/blog/' | relative_url }}"{% if page.url contains "/blog/" %} aria-current="page"{% endif %}>Blog</a>{% endif %}
         <a class="mobile-nav-link" href="https://github.com/hoshisabi">GitHub</a>
       </div>
     </nav>

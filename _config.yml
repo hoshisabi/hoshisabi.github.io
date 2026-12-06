@@ -26,3 +26,11 @@ defaults:
       path: ""
     values:
       layout: "default"
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+      # Blog posts live in _posts/ (YYYY-MM-DD-slug.md) and are listed at /blog/.
+      # The filename date sorts the list; the URL leaves it out.
+      permalink: /blog/:title/
