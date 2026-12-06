@@ -22,7 +22,7 @@ Then one night the card he pulled from behind someone's ear was on fire. The dov
 
 His magic has started to become **real**, and Huckleberry has no idea why. He's recently learned there's something **wild** in his blood: sorcery he never asked for, which he can't control and definitely can't rehearse.
 
-He's a **3rd-level sorcerer**. He still does the patter, the flourishes and the "nothing up my sleeve," partly because it's who he is and partly because he's no longer sure what *is* up his sleeve.
+He's a **4th-level sorcerer**. He still does the patter, the flourishes and the "nothing up my sleeve," partly because it's who he is and partly because he's no longer sure what *is* up his sleeve.
 
 *"For my next trick... honestly, your guess is as good as mine."*
 
