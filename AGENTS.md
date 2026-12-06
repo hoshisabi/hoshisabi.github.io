@@ -14,6 +14,13 @@ Jekyll site (GitHub Pages) — player-facing content for Dan's DM campaigns.
 - **Icewind Dale** — AL Dungeoncraft, in-person at Pandemonium Games
 - **PandoDnD** — AL drop-in table, online (Discord). Community one-shots and DungeonCraft modules; settings change by night.
 
+## Blog
+
+Posts are written in Dan's Obsidian vault and flagged `publish: blog`.
+`python scripts/publish_blog.py` writes them to `_posts/` (URL
+`/blog/<slug>/`); see the script's docstring for the conversions. Edit the
+vault note, not the generated post: the next run overwrites it.
+
 ## DM source notes
 
 Raw prep notes, transcripts, and brainstorming live at `../hoshisabi-dm`.
