@@ -16,7 +16,7 @@ last_seen: "2026-12-05"
 ## Appearances
 
 - **2026-09-19** — [Session 10 (September 19, 2026)](../sessions/2026-09-19) (*The Hands of a Healer*)
-- **2026-10-10** — [Session 13 (October 10, 2026)](../sessions/2026-10-10) (*Oath Bound Blade*)
+- **2026-10-10** — [Session 13 (October 10, 2026)](../sessions/2026-10-10) (*The Oath-Bound Blade*)
 - **2026-10-24** — [Session 14 (October 24, 2026)](../sessions/2026-10-24) (*Nine Swords Against Chaos*)
 - **2026-11-28** — [Session 15 (November 28, 2026)](../sessions/2026-11-28) (*Shadows Beneath the Skull*)
 - **2026-12-05** — [Session 16 (December 5, 2026)](../sessions/2026-12-05) (*Echoes of Betrayal*)

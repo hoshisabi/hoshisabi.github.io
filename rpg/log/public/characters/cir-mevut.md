@@ -16,6 +16,6 @@ last_seen: "2026-10-10"
 ## Appearances
 
 - **2026-09-19** — [Session 10 (September 19, 2026)](../sessions/2026-09-19) (*The Hands of a Healer*)
-- **2026-10-10** — [Session 13 (October 10, 2026)](../sessions/2026-10-10) (*Oath Bound Blade*)
+- **2026-10-10** — [Session 13 (October 10, 2026)](../sessions/2026-10-10) (*The Oath-Bound Blade*)
 
 _Note: drop-in roster; this page grows when the character appears in recaps._
