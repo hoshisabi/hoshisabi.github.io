@@ -1,13 +1,12 @@
 # The "Latest session" teaser on the landing page.
 # Update this after each session you want to highlight.
-campaign: PandoDnD
-session_label: Session 27
-date: December 2, 2026
-title: Hold Back the Dead
-adventure_code: DDHC-HBTD
-href: /rpg/pandodnd/public/sessions/2026-12-02
+campaign: Icewind Dale
+session_label: Session 24
+date: December 4, 2026
+title: Send in the Cleanup Crew
+adventure_code: FR-DC-PND-AO-24
+href: /rpg/icewind-dale/public/sessions/2026-12-04
 excerpt: >-
-  Five cities rebuilt Ironspine Keep and Szass Tam's face burned in the sky to
-  tell them to leave. Black fog rings the walls, ogre corpses carry ladders
-  grown out of their backs, and something in the mist is offended that you
-  walked away.
+  A gold dragonborn tagged as Item 14, a bear of iron plate that mends itself,
+  a door that wants a hand nobody has, and a wizard who would like his notes
+  back. The cleanup crew is coming.
