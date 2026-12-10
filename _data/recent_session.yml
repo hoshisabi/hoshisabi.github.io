@@ -1,12 +1,13 @@
 # The "Latest session" teaser on the landing page.
 # Update this after each session you want to highlight.
-campaign: Icewind Dale
-session_label: Session 24
-date: December 4, 2026
-title: Send in the Cleanup Crew
-adventure_code: FR-DC-PND-AO-24
-href: /rpg/icewind-dale/public/sessions/2026-12-04
+campaign: PandoDnD
+session_label: Session 28
+date: December 9, 2026
+title: This Spells Trouble
+adventure_code: FR-DC-LOOSE-003
+href: /rpg/pandodnd/public/sessions/2026-12-09
 excerpt: >-
-  A gold dragonborn tagged as Item 14, a bear of iron plate that mends itself,
-  a door that wants a hand nobody has, and a wizard who would like his notes
-  back. The cleanup crew is coming.
+  A fjord hidden in the Spine of the World, an iron door that wants a
+  sacrifice, and a bed that casts Sleep. Deeper in, the cult keeps chanting
+  while its leader's last ritual turns him into something with a single,
+  staring eye.
