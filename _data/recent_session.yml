@@ -1,13 +1,12 @@
 # The "Latest session" teaser on the landing page.
 # Update this after each session you want to highlight.
-campaign: PandoDnD
-session_label: Session 28
-date: December 9, 2026
-title: This Spells Trouble
-adventure_code: FR-DC-LOOSE-003
-href: /rpg/pandodnd/public/sessions/2026-12-09
+campaign: Icewind Dale
+session_label: Session 25
+date: December 11, 2026
+title: A Warm Bowl of Suspicion
+adventure_code: FR-DC-PND-AO-25
+href: /rpg/icewind-dale/public/sessions/2026-12-11
 excerpt: >-
-  A fjord hidden in the Spine of the World, an iron door that wants a
-  sacrifice, and a bed that casts Sleep. Deeper in, the cult keeps chanting
-  while its leader's last ritual turns him into something with a single,
-  staring eye.
+  The lights of Dougan's Hole promise a hot meal and a place behind the walls.
+  The sisters are ladling out stew, Auril's eyes are closed, and tomorrow night
+  three more people will go for a walk.

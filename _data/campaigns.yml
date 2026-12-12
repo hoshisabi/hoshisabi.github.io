@@ -7,9 +7,9 @@ running:
       League Dungeoncraft; homebrew since Session 20.
     status: active
     organized_play: Homebrew
-    sessions: 24
+    sessions: 25
     started: Apr 2026
-    last_updated: "2026-12-04"
+    last_updated: "2026-12-11"
     href: /rpg/icewind-dale/public/
 
   - title: PandoDnD
@@ -181,4 +181,4 @@ playing:
 # Stats displayed in the telemetry strip on the landing page.
 stats:
   active_campaigns: 2
-  sessions_logged: 79
+  sessions_logged: 80

@@ -11,13 +11,13 @@ race: Tiefling (Chthonic Legacy)
 class: Wizard 4 (Evoker)
 background: Guide
 dnd_beyond: https://www.dndbeyond.com/characters/164743608
-image: /rpg/icewind-dale/public/characters/images/alina.png
+image: /rpg/icewind-dale/public/images/portraits/alina.webp
 image_prompt: >-
   portrait of a young tiefling woman with light purple-tinged skin, small curved deep blue horns,
   brown hair in a bob cut, striking violet eyes, pointy ears, wearing a dark blue long coat over
   a deep magenta blouse, leather crossbody satchel, one hand raised holding a crackling glowing
   orb of eldritch energy, alert and confident expression with dry humor, warm amber accent highlight
-last_seen: "2026-12-04"
+last_seen: "2026-12-11"
 ---
 
 ## Description
@@ -58,3 +58,4 @@ Quick with dry humor and comfortable with risk — "that's a risk I'm willing to
 - **2026-10-09** — [Session 22 (October 9, 2026)](../sessions/2026-10-09) (*One Fabric*) — came in on broken bones; 20 on the bird story; traced the Great Hall strangeness to Joseph's pebble and proposed Durok as an Arveth detector; pressed Aldric about his scars
 - **2026-10-16** — [Session 23 (October 16, 2026)](../sessions/2026-10-16) (*The Start of Something Bigger*) — drank Durok's tea (Constitution 19) and saw the pebble's roots under the Great Hall; Arcana 18 read the perches as linked enlargement; Fireball for 22 on all three wolves; took a 36-point crit; Intelligence 18 and the doll opened the Netherese door
 - **2026-12-04** — [Session 24 (December 4, 2026)](../sessions/2026-12-04) (*Send in the Cleanup Crew*) — 4th-level Fireball melted two of three wolves, a second angled around Berg brought the bear low; Magic Missile finished two wizards; Arcana 18 tied the Shaping House crackle to the perch magic; spell slots opened the caretaker's hand-keyed door
+- **2026-12-11** — [Session 25 (December 11, 2026)](../sessions/2026-12-11) (*A Warm Bowl of Suspicion*)

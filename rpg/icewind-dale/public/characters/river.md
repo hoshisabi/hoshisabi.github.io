@@ -11,13 +11,13 @@ race: Tabaxi
 class: Rogue 3 / Monk (Swashbuckler into Monk multiclass)
 background: Mulhorandi Tomb Raider
 dnd_beyond: https://www.dndbeyond.com/characters/164761052
-image: /rpg/icewind-dale/public/characters/images/river.png
+image: /rpg/icewind-dale/public/images/portraits/river.webp
 image_prompt: >-
   portrait of an athletic feline humanoid man with snow leopard spotted fur, white and dark gray
   markings, alert amber eyes, lean muscular build, wearing practical dark leather traveling clothes
   and a wrapped scarf, short blades at his belt, quiet and competent expression suggesting someone
   accustomed to moving unseen through dangerous places, warm amber accent highlight
-last_seen: "2026-12-04"
+last_seen: "2026-12-11"
 ---
 
 ## Description
@@ -58,3 +58,4 @@ Lawful Neutral and quietly competent. Willing to skin a wolf to earn a nod from 
 - **2026-10-09** — [Session 22 (October 9, 2026)](../sessions/2026-10-09) (*One Fabric*) — Perception 29 caught Tarsk telling Veska about Tarn; Insight 18 on Durok; told the bird story straight on Performance 18; shed another level of exhaustion
 - **2026-10-16** — [Session 23 (October 16, 2026)](../sessions/2026-10-16) (*The Start of Something Bigger*) — Perception 30 over the Brotherhood camp, then a 26 found Tarn's cord at the perch; his pack map led to the hidden Netherese stair; passive 20 spotted Tarn; Evasion against the frost breath; sneak attack for 21 and Steady Aim for 24 killed two mages
 - **2026-12-04** — [Session 24 (December 4, 2026)](../sessions/2026-12-04) (*Send in the Cleanup Crew*) — flash-frozen, held still for Steady Aim: natural 20, 35 damage, exactly what the last wolf had; gave Hollis Marr his last healing potion; took 11 lightning trying Sleight of Hand on a door keyed to a hand
+- **2026-12-11** — [Session 25 (December 11, 2026)](../sessions/2026-12-11) (*A Warm Bowl of Suspicion*)

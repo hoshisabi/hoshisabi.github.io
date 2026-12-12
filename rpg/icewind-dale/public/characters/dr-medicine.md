@@ -12,14 +12,14 @@ race: Human
 class: Warlock 9 (Great Old One Patron)
 background: Charlatan
 dnd_beyond: https://www.dndbeyond.com/characters/164677217
-image: /rpg/icewind-dale/public/characters/images/dr-medicine.png
+image: /rpg/icewind-dale/public/images/portraits/dr-medicine.webp
 image_prompt: >-
   portrait of a tall lean human man in a long dark frock coat, top hat, and bow tie,
   one hand raised holding a small glass vial of glowing amber liquid up to the light,
   other hand tucked in coat pocket, wide confident showman's smile that suggests he has
   already sold you something, faint eldritch shimmer hinting at hidden power beneath the patter,
   warm amber accent highlight
-last_seen: "2026-12-04"
+last_seen: "2026-12-11"
 ---
 
 ## Description
@@ -57,3 +57,4 @@ Fully committed to the bit at all times. Sells snake oil to anything that will h
 - **2026-10-02** — [Session 21 (October 2, 2026)](../sessions/2026-10-02) (*Tribe of the Weaver*) — natural 20 Persuasion on Eyvend's eulogy; Arcana 22 at the Tribe of the Weaver naming showed him Arveth as a spider and a mountain at once; asked the earth elemental about the mountain over there, which was much closer by nightfall; summoned Gunther as a flying aberration for 24 psychic and Eldritch Blast for 21 against the collared bird
 - **2026-10-16** — [Session 23 (October 16, 2026)](../sessions/2026-10-16) (*The Start of Something Bigger*) — Synaptic Static at DC 18 for 31 psychic, and no wolf saved; couldn't get Durok's tea down at disadvantage; finished a wolf with Eldritch Blast, then dropped prone out of the last mage's sight
 - **2026-12-04** — [Session 24 (December 4, 2026)](../sessions/2026-12-04) (*Send in the Cleanup Crew*) — Inspiring Leader for 13 temporary HP; summoned Gunter beside Carl to free him, and Gunter's claws stopped the bear's mending and then finished it; Synaptic Static for 31 on the wizards; Heroic Inspiration turned a Thunderwave save into a 20; told Corwen Tallis he got lost
+- **2026-12-11** — [Session 25 (December 11, 2026)](../sessions/2026-12-11) (*A Warm Bowl of Suspicion*)
