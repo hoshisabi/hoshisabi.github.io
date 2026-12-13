@@ -1,12 +1,12 @@
 # The "Latest session" teaser on the landing page.
 # Update this after each session you want to highlight.
-campaign: Icewind Dale
-session_label: Session 25
-date: December 11, 2026
-title: A Warm Bowl of Suspicion
-adventure_code: FR-DC-PND-AO-25
-href: /rpg/icewind-dale/public/sessions/2026-12-11
+campaign: Legends of Greyhawk
+session_label: Session 17
+date: December 12, 2026
+title: Havoc and High Seas
+adventure_code: LOG-LOI-2-1
+href: /rpg/log/public/sessions/2026-12-12
 excerpt: >-
-  The lights of Dougan's Hole promise a hot meal and a place behind the walls.
-  The sisters are ladling out stew, Auril's eyes are closed, and tomorrow night
-  three more people will go for a walk.
+  Chum in the water, a pirate overboard, and a captain's trophy room full of
+  traps waiting for a careless hand. The Tallyho needs a crew that can sail,
+  think, and keep its head through the Laughing Skull Atoll.
