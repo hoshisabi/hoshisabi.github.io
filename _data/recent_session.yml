@@ -1,12 +1,12 @@
 # The "Latest session" teaser on the landing page.
 # Update this after each session you want to highlight.
-campaign: Legends of Greyhawk
-session_label: Session 17
-date: December 12, 2026
-title: Havoc and High Seas
-adventure_code: LOG-LOI-2-1
-href: /rpg/log/public/sessions/2026-12-12
+campaign: PandoDnD
+session_label: Session 29
+date: December 16, 2026
+title: Winter's Splendor
+adventure_code: DDAL00-05
+href: /rpg/pandodnd/public/sessions/2026-12-16
 excerpt: >-
-  Chum in the water, a pirate overboard, and a captain's trophy room full of
-  traps waiting for a careless hand. The Tallyho needs a crew that can sail,
-  think, and keep its head through the Laughing Skull Atoll.
+  Snow on the Sea Ward, carols in a noble's ballroom, and an angel's song cut
+  short by a sting. Upstairs, a little girl's storybook has started writing her
+  name, and her toys spell out something that answers.
