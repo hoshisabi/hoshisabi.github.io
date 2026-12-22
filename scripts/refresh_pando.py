@@ -73,6 +73,30 @@ def parse_title(raw: str) -> tuple[str, str]:
     return "", raw
 
 
+TIER_BY_LEVELS = {(1, 4): 1, (5, 10): 2, (11, 16): 3, (17, 20): 4}
+
+
+def tier_line(content: str, start: dt.datetime, end: dt.datetime) -> str:
+    """Build "Tier 1 · APL 3 · 2 hours" from the entry; parts not found are left out."""
+    plain = strip_html(content)
+    parts = []
+
+    levels = re.search(r"Character levels (\d+)\s*[-–]\s*(\d+)", plain)
+    tier = TIER_BY_LEVELS.get((int(levels[1]), int(levels[2]))) if levels else None
+    if tier:
+        parts.append(f"Tier {tier}")
+    elif levels:
+        parts.append(f"Levels {levels[1]}-{levels[2]}")
+
+    apl = re.search(r"\bAPL:?\s*(\d+)", plain)
+    if apl:
+        parts.append(f"APL {apl[1]}")
+
+    hours = (end - start).total_seconds() / 3600
+    parts.append(f"{hours:g} hour{'' if hours == 1 else 's'}")
+    return " · ".join(parts)
+
+
 def first_text(elem: ET.Element | None) -> str:
     return (elem.text or "").strip() if elem is not None else ""
 
@@ -118,7 +142,7 @@ def parse_entries(xml_bytes: bytes) -> list[dict]:
             "title": title,
             "date": start.isoformat(),
             "end": end.isoformat(),
-            "tier": "Tier 2 · APL 8 · 2 hours",  # leave hardcoded for now
+            "tier": tier_line(content, start, end),
             "summary": summary,
             "link": link or "https://warhorn.net/events/pandodnd",
         })
