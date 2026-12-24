@@ -20,9 +20,9 @@ running:
       the table does not.
     status: active
     organized_play: Adventurers League
-    sessions: 44
+    sessions: 45
     started: "2024"
-    last_updated: "2026-12-16"
+    last_updated: "2026-12-23"
     href: /rpg/pandodnd/public/
 
   - title: "Phandelver and Below: The Shattered Obelisk"
@@ -181,4 +181,4 @@ playing:
 # Stats displayed in the telemetry strip on the landing page.
 stats:
   active_campaigns: 2
-  sessions_logged: 81
+  sessions_logged: 82

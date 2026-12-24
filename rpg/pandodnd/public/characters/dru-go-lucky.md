@@ -8,7 +8,7 @@ player_slug: dscharfe
 class: Wood Elf Druid 2
 dnd_beyond: https://www.dndbeyond.com/characters/155904683
 image: /rpg/pandodnd/public/images/portraits/dru-go-lucky.webp
-last_seen: "2026-12-16"
+last_seen: "2026-12-23"
 ---
 
 ## Appearances
@@ -19,5 +19,6 @@ last_seen: "2026-12-16"
 - **2026-11-18** — [Session 25 (November 18, 2026)](../sessions/2026-11-18) (*This Spells Trouble*)
 - **2026-12-02** — [Session 27 (December 2, 2026)](../sessions/2026-12-02) (*Hold Back the Dead*)
 - **2026-12-16** — [Session 29 (December 16, 2026)](../sessions/2026-12-16) (*Winter's Splendor*)
+- **2026-12-23** — [Session 30 (December 23, 2026)](../sessions/2026-12-23) (*Winter's Flame*)
 
 _Note: drop-in roster; this page grows when the character appears in recaps._
