@@ -3,7 +3,7 @@
 # Do not edit by hand — your changes will be overwritten on the next refresh.
 
 source: https://warhorn.net/events/pandodnd/schedule/Ya7RynA9U_XsaE_Ve6Ht.atom
-generated_at: '2026-12-26T12:40:45+00:00'
+generated_at: '2026-12-27T12:52:39+00:00'
 entries:
 - code: SJ-DC
   title: Happy New Year!
@@ -12,3 +12,39 @@ entries:
   tier: Tier 2 · APL 8 · 2 hours
   summary: SJ-DC Happy New Year! Wed 12/30 7-9pm at Online (details in event)
   link: https://warhorn.net/events/pandodnd/schedule/sessions/81aa188b-6127-45c9-8146-413bf1c8526b
+- code: ''
+  title: '[LoG][WC 1-01] Bandits, Cultists, and Dragons? Oh My!'
+  date: '2027-01-02T14:00:00-05:00'
+  end: '2027-01-02T17:00:00-05:00'
+  tier: Levels 1-2 · 3 hours
+  summary: '[LoG][WC 1-01] Bandits, Cultists, and Dragons? Oh My! Sat 1/2 2-5pm at
+    Online (details in event)'
+  link: https://warhorn.net/events/pandodnd/schedule/sessions/661e126e-722e-47eb-afb7-938d506b3524
+- code: DDAL00-05
+  title: Winter's Splendor
+  date: '2027-01-06T19:00:00-05:00'
+  end: '2027-01-06T21:00:00-05:00'
+  tier: Tier 1 · APL 3 · 2 hours
+  summary: DDAL00-05 Winter's Splendor Wed 1/6 7-9pm at Online (details in event)
+  link: https://warhorn.net/events/pandodnd/schedule/sessions/67386fe4-6f83-4790-839d-476439866bff
+- code: PS-DC-PUB-16
+  title: Juxtaposition
+  date: '2027-01-13T19:00:00-05:00'
+  end: '2027-01-13T21:00:00-05:00'
+  tier: Tier 2 · APL 8 · 2 hours
+  summary: PS-DC-PUB-16 Juxtaposition Wed 1/13 7-9pm at Online (details in event)
+  link: https://warhorn.net/events/pandodnd/schedule/sessions/4163198a-b620-4f3c-98f0-0edb49c99ed9
+- code: DDAL00-04
+  title: Winter's Flame
+  date: '2027-01-20T19:00:00-05:00'
+  end: '2027-01-20T21:00:00-05:00'
+  tier: Tier 1 · APL 3 · 2 hours
+  summary: DDAL00-04 Winter's Flame Wed 1/20 7-9pm at Online (details in event)
+  link: https://warhorn.net/events/pandodnd/schedule/sessions/8eb7ec79-7fc1-4ade-a663-268c8355c544
+- code: PS-DC-PUB-04
+  title: Market Value
+  date: '2027-01-27T19:00:00-05:00'
+  end: '2027-01-27T21:00:00-05:00'
+  tier: Tier 2 · 2 hours
+  summary: PS-DC-PUB-04 Market Value Wed 1/27 7-9pm at Online (details in event)
+  link: https://warhorn.net/events/pandodnd/schedule/sessions/71df2504-70eb-4007-b471-c3a5da2047ad
