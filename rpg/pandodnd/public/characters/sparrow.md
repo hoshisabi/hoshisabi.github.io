@@ -10,7 +10,7 @@ class: Halfling Arcane Trickster Rogue 8
 alignment: True Neutral
 dnd_beyond: https://www.dndbeyond.com/characters/146856726
 image: /rpg/pandodnd/public/images/portraits/sparrow.webp
-last_seen: "2026-10-14"
+last_seen: "2026-12-30"
 ---
 
 ## Appearances
@@ -23,6 +23,7 @@ last_seen: "2026-10-14"
 - **2026-08-19** — [Session 14 (August 19, 2026)](../sessions/2026-08-19) (*Spider Hunt*)
 - **2026-08-26** — [Session 15 (August 26, 2026)](../sessions/2026-08-26) (*Juxtaposition*)
 - **2026-10-14** — [Session 22 (October 14, 2026)](../sessions/2026-10-14) (*Escape from Paradise*)
+- **2026-12-30** — [Session 31 (December 30, 2026)](../sessions/2026-12-30) (*Happy New Year!*)
 
 _Note: drop-in roster; this page grows when the character appears in recaps._
 

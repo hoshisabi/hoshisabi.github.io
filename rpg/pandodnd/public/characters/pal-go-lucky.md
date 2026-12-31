@@ -10,7 +10,7 @@ class: Hill Dwarf Paladin 6 (Oath of the Ancients)
 alignment: Lawful Good
 dnd_beyond: https://www.dndbeyond.com/characters/141093656
 image: /rpg/pandodnd/public/images/portraits/pal-go-lucky.webp
-last_seen: "2026-10-28"
+last_seen: "2026-12-30"
 ---
 
 ## Appearances
@@ -24,6 +24,7 @@ last_seen: "2026-10-28"
 - **2026-08-19** — [Session 14 (August 19, 2026)](../sessions/2026-08-19) (*Spider Hunt*)
 - **2026-08-26** — [Session 15 (August 26, 2026)](../sessions/2026-08-26) (*Juxtaposition*)
 - **2026-10-28** — [Session 23 (October 28, 2026)](../sessions/2026-10-28) (*Beneath the Prison Tree*)
+- **2026-12-30** — [Session 31 (December 30, 2026)](../sessions/2026-12-30) (*Happy New Year!*)
 
 _Note: drop-in roster; this page grows when the character appears in recaps._
 
