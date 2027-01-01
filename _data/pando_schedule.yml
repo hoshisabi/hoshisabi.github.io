@@ -3,7 +3,7 @@
 # Do not edit by hand — your changes will be overwritten on the next refresh.
 
 source: https://warhorn.net/events/pandodnd/schedule/Ya7RynA9U_XsaE_Ve6Ht.atom
-generated_at: '2026-12-31T14:06:21+00:00'
+generated_at: '2027-01-01T14:44:02+00:00'
 entries:
 - code: ''
   title: '[LoG][WC 1-01] Bandits, Cultists, and Dragons? Oh My!'
@@ -49,3 +49,10 @@ entries:
   summary: DDAL06-02 The Redemption of Kelvan Wed 2/3 7-9pm at Online (details in
     event)
   link: https://warhorn.net/events/pandodnd/schedule/sessions/f9898cca-1e7a-49e7-9368-f72ef824aefc
+- code: PS-DC-PUB-02
+  title: Endless Glory
+  date: '2027-02-10T19:00:00-05:00'
+  end: '2027-02-10T21:00:00-05:00'
+  tier: Tier 2 · 2 hours
+  summary: PS-DC-PUB-02 Endless Glory Wed 2/10 7-9pm at Online (details in event)
+  link: https://warhorn.net/events/pandodnd/schedule/sessions/b395d3d1-dd4d-4389-a9e9-a95eb1b0ed88
