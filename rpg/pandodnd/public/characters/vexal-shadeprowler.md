@@ -3,7 +3,7 @@ campaign_url: /rpg/pandodnd/public/
 campaign_name: PandoDnD
 layout: character
 title: Vexal Shadeprowler
-player: MarkD
+player: Mark
 player_slug: markd
 class: Shadar-kai Ranger 6 (Gloom Stalker)
 dnd_beyond: https://www.dndbeyond.com/characters/167218673

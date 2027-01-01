@@ -3,7 +3,7 @@ campaign_url: /rpg/pandodnd/public/
 campaign_name: PandoDnD
 layout: character
 title: Tarik
-player: TreyM
+player: Trey
 player_slug: treym
 class: Human Ranger 10 (Hollow Warden)
 dnd_beyond: https://www.dndbeyond.com/characters/167078717
